@@ -1,0 +1,144 @@
+{
+  "schema": "bike_master_v1",
+  "version": "1.0.4",
+  "min_app_version": "1.0.0",
+  "last_updated": "2025-04-19",
+  "brands": [
+    {
+      "id": "royal_enfield",
+      "name": "Royal Enfield",
+      "type": "ICE",
+      "country": "India",
+      "logo_url": "https://banner2.cleanpng.com/20180920/que/kisspng-logo-royal-enfield-enfield-cycle-co-ltd-brand-fon-yellow-point-zrich-suzuki-royal-enfield-sym-m-1713938535080.webp",
+      "models": [
+        {
+          "model_id": "classic_350",
+          "brand_id": "royal_enfield",
+          "name": "Classic 350",
+          "engine_cc": 349,
+          "fuel_type": "Petrol",
+          "mileage_kmpl": 35,
+          "weight_kg": 195,
+          "service_interval_km": 5000,
+          "service_interval_months": 6,
+          "launch_year": 2021,
+          "image_url": "https://www.bikewale.com/royalenfield-bikes/classic-350/colours/"
+        },
+        {
+          "model_id": "hunter_350",
+          "brand_id": "royal_enfield",
+          "name": "Hunter 350",
+          "engine_cc": 349,
+          "fuel_type": "Petrol",
+          "mileage_kmpl": 36,
+          "weight_kg": 181,
+          "service_interval_km": 5000,
+          "service_interval_months": 6,
+          "launch_year": 2022,
+          "image_url": "https://www.royalenfield.com/in/en/motorcycles/tripper/"
+        }
+      ]
+    },
+    {
+      "id": "tvs",
+      "name": "TVS",
+      "type": "ICE",
+      "country": "India",
+      "logo_url": "https://www.vecteezy.com/vector-art/20336393-tvs-logo-vector-tvs-icon-transparent-png",
+      "models": [
+        {
+          "model_id": "apache_rtr_160",
+          "brand_id": "tvs",
+          "name": "Apache RTR 160",
+          "engine_cc": 159.7,
+          "fuel_type": "Petrol",
+          "mileage_kmpl": 47,
+          "weight_kg": 137,
+          "service_interval_km": 5000,
+          "service_interval_months": 6,
+          "launch_year": 2020,
+          "image_url": "https://www.bikewale.com/tvs-bikes/apache-160/"
+        },
+        {
+          "model_id": "raider_125",
+          "brand_id": "tvs",
+          "name": "Raider 125",
+          "engine_cc": 124.8,
+          "fuel_type": "Petrol",
+          "mileage_kmpl": 56,
+          "weight_kg": 123,
+          "service_interval_km": 5000,
+          "service_interval_months": 6,
+          "launch_year": 2021,
+          "image_url": "https://timesofindia.indiatimes.com/auto/bikes/2025-tvs-raider-125-launched-at-rs-93800-whats-new/articleshow/124360359.cms"
+        }
+      ]
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "type": "ICE",
+      "country": "Japan",
+      "logo_url": "https://seeklogo.com/vector-logo/284902/honda",
+      "models": [
+        {
+          "model_id": "shine_125",
+          "brand_id": "honda",
+          "name": "Shine 125",
+          "engine_cc": 124,
+          "fuel_type": "Petrol",
+          "mileage_kmpl": 55,
+          "weight_kg": 114,
+          "service_interval_km": 6000,
+          "service_interval_months": 6,
+          "launch_year": 2019,
+          "image_url": "https://bubhandari.net/honda-two-wheeler/bikes/cb-shine"
+        }
+      ]
+    },
+    {
+      "id": "bajaj",
+      "name": "Bajaj",
+      "type": "ICE",
+      "country": "India",
+      "logo_url": "https://seeklogo.com/vector-logo/390867/bajaj",
+      "models": []
+    },
+    {
+      "id": "yamaha",
+      "name": "Yamaha",
+      "type": "ICE",
+      "country": "Japan",
+      "logo_url": "https://logos-world.net/yamaha-logo/",
+      "models": []
+    },
+    {
+      "id": "ola_electric",
+      "name": "Ola Electric",
+      "type": "Electric",
+      "country": "India",
+      "logo_url": "https://www.pinterest.com/pin/ola-electric-logo--637822366006929961/",
+      "models": [
+        {
+          "model_id": "s1_pro",
+          "brand_id": "ola_electric",
+          "name": "S1 Pro",
+          "fuel_type": "Electric",
+          "weight_kg": 125,
+          "service_interval_km": 10000,
+          "service_interval_months": 12,
+          "launch_year": 2023,
+          "image_url": "https://www.bikedekho.com/ola-electric/s1-pro-sport"
+        }
+      ]
+    },
+    {
+      "id": "ather",
+      "name": "Ather Energy",
+      "type": "Electric",
+      "country": "India",
+      "logo_url": "https://seeklogo.com/vector-logo/640339/ather-energy",
+      "models": []
+    }
+  ]
+}
