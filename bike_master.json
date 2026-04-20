@@ -1,6 +1,6 @@
 {
   "schema": "bike_master_v1",
-  "version": "1.0.4",
+  "version": "1.0.9",
   "min_app_version": "1.0.0",
   "last_updated": "2025-04-19",
   "brands": [
@@ -22,7 +22,7 @@
           "service_interval_km": 5000,
           "service_interval_months": 6,
           "launch_year": 2021,
-          "image_url": "https://www.bikewale.com/royalenfield-bikes/classic-350/colours/"
+          "image_url": "https://imgd.aeplcdn.com/1056x594/n/kjerleb_1768265.jpg?q=80&wm=3"
         },
         {
           "model_id": "hunter_350",
@@ -35,7 +35,7 @@
           "service_interval_km": 5000,
           "service_interval_months": 6,
           "launch_year": 2022,
-          "image_url": "https://www.royalenfield.com/in/en/motorcycles/tripper/"
+          "image_url": "https://motar-company.com.np/_next/image?url=https%3A%2F%2Fbucket.motar-company.com.np%2Fmotar%2Fgeneral%2FRoyal_Enfield_Hunter_350_Photo_1.webp&w=640&q=75"
         }
       ]
     },
@@ -44,7 +44,7 @@
       "name": "TVS",
       "type": "ICE",
       "country": "India",
-      "logo_url": "https://www.vecteezy.com/vector-art/20336393-tvs-logo-vector-tvs-icon-transparent-png",
+      "logo_url": "https://toppng.com/uploads/preview/tvs-vector-logo-free-download-11574023530akrlm14a2x.png",
       "models": [
         {
           "model_id": "apache_rtr_160",
@@ -57,7 +57,7 @@
           "service_interval_km": 5000,
           "service_interval_months": 6,
           "launch_year": 2020,
-          "image_url": "https://www.bikewale.com/tvs-bikes/apache-160/"
+          "image_url": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/tvs-apache-160-rm-drum-black-edition1732629216165.jpg?q=80"
         },
         {
           "model_id": "raider_125",
@@ -70,7 +70,7 @@
           "service_interval_km": 5000,
           "service_interval_months": 6,
           "launch_year": 2021,
-          "image_url": "https://timesofindia.indiatimes.com/auto/bikes/2025-tvs-raider-125-launched-at-rs-93800-whats-new/articleshow/124360359.cms"
+          "image_url": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/tvs-raider-125-drum1741766352464.jpg?q=80"
         }
       ]
     },
@@ -79,7 +79,7 @@
       "name": "Honda",
       "type": "ICE",
       "country": "Japan",
-      "logo_url": "https://seeklogo.com/vector-logo/284902/honda",
+      "logo_url": "https://fellowstudio.com/wp-content/uploads/2024/02/honda-logo-1.png",
       "models": [
         {
           "model_id": "shine_125",
@@ -92,7 +92,7 @@
           "service_interval_km": 6000,
           "service_interval_months": 6,
           "launch_year": 2019,
-          "image_url": "https://bubhandari.net/honda-two-wheeler/bikes/cb-shine"
+          "image_url": "https://imgd.aeplcdn.com/1056x594/n/glitkgb_1848460.jpg?q=80"
         }
       ]
     },
@@ -101,23 +101,51 @@
       "name": "Bajaj",
       "type": "ICE",
       "country": "India",
-      "logo_url": "https://seeklogo.com/vector-logo/390867/bajaj",
-      "models": []
+      "logo_url": "https://cdn.iconscout.com/icon/free/png-256/free-bajaj-icon-svg-download-png-2249150.png?f=webp",
+      "models": [
+        {
+          "model_id": "pulsar_150",
+          "brand_id": "bajaj",
+          "name": "Pulsar 150",
+          "engine_cc": 149,
+          "fuel_type": "Petrol",
+          "mileage_kmpl": 48,
+          "weight_kg": 148,
+          "service_interval_km": 3000,
+          "service_interval_months": 3,
+          "launch_year": 2001,
+          "image_url": "https://imgd.aeplcdn.com/1056x594/n/93ocqib_1909008.png?q=80"
+        }
+      ]
     },
     {
       "id": "yamaha",
       "name": "Yamaha",
       "type": "ICE",
       "country": "Japan",
-      "logo_url": "https://logos-world.net/yamaha-logo/",
-      "models": []
+      "logo_url": "https://icon2.cleanpng.com/20180517/klq/avrw7h6ot.webp",
+      "models": [
+        {
+          "model_id": "fzs_fi_v4",
+          "brand_id": "yamaha",
+          "name": "FZS FI V4",
+          "engine_cc": "\r\n149 ",
+          "fuel_type": "Petrol",
+          "mileage_kmpl": 60,
+          "weight_kg": 136,
+          "service_interval_km": 5000,
+          "service_interval_months": 3,
+          "launch_year": 2023,
+          "image_url": "https://imgd.aeplcdn.com/664x374/n/bw/models/colors/yamaha-select-model-matte-black-1704795170909.png?q=80"
+        }
+      ]
     },
     {
       "id": "ola_electric",
       "name": "Ola Electric",
       "type": "Electric",
       "country": "India",
-      "logo_url": "https://www.pinterest.com/pin/ola-electric-logo--637822366006929961/",
+      "logo_url": "https://toppng.com/uploads/preview/ola-cabs-logo-11609370766i2yfjghvsv.png",
       "models": [
         {
           "model_id": "s1_pro",
@@ -128,7 +156,7 @@
           "service_interval_km": 10000,
           "service_interval_months": 12,
           "launch_year": 2023,
-          "image_url": "https://www.bikedekho.com/ola-electric/s1-pro-sport"
+          "image_url": "https://imgd.aeplcdn.com/664x374/n/cw/ec/1/versions/ola-s1-pro-gen-3-3-kwh1738318416778.jpg?q=80"
         }
       ]
     },
@@ -137,8 +165,20 @@
       "name": "Ather Energy",
       "type": "Electric",
       "country": "India",
-      "logo_url": "https://seeklogo.com/vector-logo/640339/ather-energy",
-      "models": []
+      "logo_url": "https://solarimpulse.com/files/companies/logo/2018-08-01-095133/logo_Ather_Energy.jpg",
+      "models": [
+        {
+          "model_id": "rizta",
+          "brand_id": "ather",
+          "name": "Rizta",
+          "fuel_type": "Electric",
+          "weight_kg": 125,
+          "service_interval_km": 3000,
+          "service_interval_months": 3,
+          "launch_year": 2024,
+          "image_url": "https://imgd.aeplcdn.com/664x374/n/bw/models/colors/ather-select-model-deccan-grey-1712392628151.png?q=80"
+        }
+      ]
     }
   ]
 }

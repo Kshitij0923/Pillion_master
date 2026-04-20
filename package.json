@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
+    "build:masters": "node excel_to_json.js",
+    "stage:masters": "node upload_to_firebase.js --skip-deploy",
+    "upload:masters": "node upload_to_firebase.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
